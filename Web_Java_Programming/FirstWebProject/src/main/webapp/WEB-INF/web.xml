@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         version="6.0">
+
+    <servlet>
+        <servlet-name>Time</servlet-name>
+        <servlet-class>org.bits.GetTimeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Time</servlet-name>
+        <url-pattern>/GetTime</url-pattern>
+    </servlet-mapping>
+
+</web-app>

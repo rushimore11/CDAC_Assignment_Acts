@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee"
+         xmlns:xsi="http://w3.org"
+         xsi:schemaLocation="https://jakarta.ee https://jakarta.ee"
+         version="6.0">
+
+  <display-name>ThirdWebApp</display-name>
+
+  <welcome-file-list>
+    <welcome-file>CheckBrowser</welcome-file>
+    <welcome-file>login.html</welcome-file>
+  </welcome-file-list>
+
+  <servlet>
+    <servlet-name>CheckBrowser</servlet-name>
+    <servlet-class>org.bits.web.CheckBrowser</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CheckBrowser</servlet-name>
+    <url-pattern>/CheckBrowser</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Authenticate</servlet-name>
+    <servlet-class>org.bits.web.Authenticate</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Authenticate</servlet-name>
+    <url-pattern>/Authenticate</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Category</servlet-name>
+    <servlet-class>org.bits.web.Category</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Category</servlet-name>
+    <url-pattern>/Category</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Products</servlet-name>
+    <servlet-class>org.bits.web.Products</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Products</servlet-name>
+    <url-pattern>/Products</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddCart</servlet-name>
+    <servlet-class>org.bits.web.AddCart</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddCart</servlet-name>
+    <url-pattern>/AddCart</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ListCart</servlet-name>
+    <servlet-class>org.bits.web.ListCart</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListCart</servlet-name>
+    <url-pattern>/ListCart</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>PaymentServlet</servlet-name>
+    <servlet-class>org.bits.web.PaymentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>PaymentServlet</servlet-name>
+    <url-pattern>/PaymentServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Logout</servlet-name>
+    <servlet-class>org.bits.web.Logout</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Logout</servlet-name>
+    <url-pattern>/Logout</url-pattern>
+  </servlet-mapping>
+
+</web-app>
