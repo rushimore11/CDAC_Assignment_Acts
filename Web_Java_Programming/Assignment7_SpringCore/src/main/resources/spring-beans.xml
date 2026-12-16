@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Technique 1: Explicit XML Bean Definition -->
+    <bean id="xmlUser" class="org.bits.assignment7.beans.Users" scope="prototype">
+        <property name="userName" value="bits_student"/>
+        <property name="password" value="pass123"/>
+        <property name="name" value="Rahul Sharma"/>
+        <property name="email" value="rahul@bits.edu"/>
+    </bean>
+
+    <!-- Technique 2: Component Scan for @Component classes -->
+ <context:component-scan base-package="org.bits.assignment7.beans">
+        <context:exclude-filter type="assignable" expression="org.bits.assignment7.beans.FacebookAccount"/>
+    </context:component-scan>
+
+</beans>
