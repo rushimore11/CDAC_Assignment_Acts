@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee"
+         xmlns:xsi="http://w3.org"
+         xsi:schemaLocation="https://jakarta.ee https://jakarta.ee"
+         version="6.0">
+
+    <display-name>Assignment7_HibernateWeb</display-name>
+
+    <context-param>
+        <param-name>cartClass</param-name>
+        <param-value>org.bits.assignment7.cart.ShoppingCart</param-value>
+    </context-param>
+
+    <welcome-file-list>
+        <welcome-file>viewcategories.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
